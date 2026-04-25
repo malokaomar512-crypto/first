@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+
+
+.top-text {
+    width: 85%;
+    text-align: center;
+    margin: 30px auto;
+    height: 1.5;
+}
+
+.top-boxes {
+    width: 80%;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+.box {
+    width: 250px;
+    height: 150px;
+    background-color: black;
+    float: left;
+    margin-right: 30px;
+    margin-left: 10px;
+}
+
+
+
+.work-link {
+    display: block;
+    width: 80%;
+    margin: 15px auto 20px;
+    text-align: right;
+    text-transform: uppercase;
+    color: red;
+    text-decoration: none;
+    clear: both;
+}
+
+.cards {
+    width: 80%;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+.card {
+    width: 20%;
+    float: left;
+    margin-right: 2.66%;
+    margin-bottom: 35px;
+}
+
+
+.card-title {
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.square {
+    width: 35px;
+    height: 35px;
+    background-color: black;
+    float: left;
+    margin-right: 8px;
+}
+
+.card h3 {
+    float: left;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.card p {
+    clear: both;
+    font-size: 16px;
+    height: 1.5;
+    text-align:justify;
+    margin-bottom: 10px;
+}
+
+.read-more {
+    color: red;
+    text-decoration: none;
+    display: block;
+    text-align: right;
+}
+#mmm{
+    background-color: grey;
+    border-top: 2px solid grey;
+    padding: 20px 50px;
+}
